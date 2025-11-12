@@ -1,0 +1,13 @@
+{
+  "ranking": [
+    "asc(totalUniqueOutputsCoAuthoredAcrossTeams)",
+    "typo",
+    "geo",
+    "words",
+    "filters",
+    "proximity",
+    "attribute",
+    "exact",
+    "custom"
+  ]
+}

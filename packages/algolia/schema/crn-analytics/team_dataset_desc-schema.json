@@ -1,0 +1,14 @@
+{
+  "ranking": [
+    "desc(Dataset)",
+    "desc(outputsCoProducedWithin.Dataset)",
+    "typo",
+    "geo",
+    "words",
+    "filters",
+    "proximity",
+    "attribute",
+    "exact",
+    "custom"
+  ]
+}

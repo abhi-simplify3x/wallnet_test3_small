@@ -1,0 +1,14 @@
+{
+  "ranking": [
+    "desc(Lab Material)",
+    "desc(outputsCoProducedWithin.Lab Material)",
+    "typo",
+    "geo",
+    "words",
+    "filters",
+    "proximity",
+    "attribute",
+    "exact",
+    "custom"
+  ]
+}

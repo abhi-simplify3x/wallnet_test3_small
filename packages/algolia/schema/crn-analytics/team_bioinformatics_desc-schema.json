@@ -1,0 +1,14 @@
+{
+  "ranking": [
+    "desc(Bioinformatics)",
+    "desc(outputsCoProducedWithin.Bioinformatics)",
+    "typo",
+    "geo",
+    "words",
+    "filters",
+    "proximity",
+    "attribute",
+    "exact",
+    "custom"
+  ]
+}

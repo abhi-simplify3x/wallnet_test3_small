@@ -1,0 +1,14 @@
+{
+  "ranking": [
+    "desc(Protocol)",
+    "desc(outputsCoProducedWithin.Protocol)",
+    "typo",
+    "geo",
+    "words",
+    "filters",
+    "proximity",
+    "attribute",
+    "exact",
+    "custom"
+  ]
+}

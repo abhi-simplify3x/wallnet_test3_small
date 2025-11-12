@@ -1,0 +1,13 @@
+{
+  "ranking": [
+    "desc(outputsCoProducedAcross.byDocumentType.Dataset)",
+    "typo",
+    "geo",
+    "words",
+    "filters",
+    "proximity",
+    "attribute",
+    "exact",
+    "custom"
+  ]
+}
